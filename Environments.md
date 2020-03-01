@@ -1,5 +1,7 @@
 As of the first release of this package, **three different environments** have been provided.  
-All the files pertaining to an environment are contained under the folder `envs/$(env_name)/`. These files are:  
+All the files pertaining to an environment are contained under the folder `envs/$(env_name)/`.  
+
+## Example of files
 * **metric.pgm**: the metric map of the environment
 * **metric.yaml**: the yaml file of the metric map
 * **topomap.tpg**: the topological representation of the metric map. To understand how to create topological maps, see the section #TODO
@@ -7,6 +9,19 @@ All the files pertaining to an environment are contained under the folder `envs/
 * **world.world**: the .world file used by Gazebo to load the physics of the environment
 * **adjlist.txt**: the adjacency list of the environment, representing a node and its neighbours. It is a necessary input for the topological planner
 
+## Add a new environment
+To add a new environment:
+1. create a subfolder under `envs/`. **The name of the subfolder will be the name of the environment** that you'll have to use from now on.
+2. In the subfolder, add the metric map of the environment (both in .yaml and in .pgm format, you can map a new environment using ROS package gmapping) and the .world file for Gazebo. **The names of the files should follow the naming provided in the [example](https://github.com/DavMrc/multirobot_interference/wiki/Environments/_edit#example-of-files) above**.
+3. Run `roslaunch multirobot_interference map_editor.launch environment:=YOUR_SUBF_NAME`. This will run a GUI that lets you choose the interest points on the map. Follow the instructions printed on _STDOUT_. When finished, the topological map, the adjacency list and the `visualiseimage.png` will be added under `envs/YOUR_SUBF_NAME/`.
+4. You're now ready to use the environment in your experiments.
+
+## Environment usage
+As previously said, **an environment gets the name from the name of the subfolder of `envs/`**. In the first release, these subfolders are `house/`, `office/` and `condo_floor/`. To switch between environments, simply add an inline argument `environment:=ENV_NAME` to the shell command you're launching.  
+For example, `roslaunch multirobot_interference start.launch environment:=office`.  
+**If no environment is provided, the default is house**.  
+
+## Metric maps provided
 ### HOUSE
 ![house](https://user-images.githubusercontent.com/45066379/75609172-a686b980-5b06-11ea-990c-26938b545386.jpg)  
 

@@ -5,7 +5,7 @@ All the files pertaining to an environment are contained under the folder `envs/
 * **metric.pgm**: the metric map of the environment
 * **metric.yaml**: the yaml file of the metric map
 * **topomap.tpg**: the topological representation of the metric map. To understand how to create topological maps, see the section [creating a topological map](https://github.com/DavMrc/multirobot_interference/wiki/Creating-a-topological-map) of the wiki.
-* **visualiseimage.png**: a joint image that shows both the metric map and the interest points defined in it.
+* **visualiseimage.png**: an image that shows both the metric map and the interest points defined. It is created after creating/editing the topological map of an environment.
 * **world.world**: the .world file used by Gazebo to load the physics of the environment
 * **adjlist.txt**: the adjacency list of the environment, representing a node and its neighbours. It is a necessary input for the topological planner
 

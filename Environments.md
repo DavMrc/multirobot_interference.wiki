@@ -13,7 +13,7 @@ All the files pertaining to an environment are contained under the folder `envs/
 To add a new environment:
 1. create a subfolder under `envs/`. **The name of the subfolder will be the name of the environment** that you'll have to use from now on.
 2. In the subfolder, add the metric map of the environment (both in .yaml and in .pgm format, you can map a new environment using ROS package gmapping) and the .world file for Gazebo. **The names of the files should follow the naming provided in the [example](https://github.com/DavMrc/multirobot_interference/wiki/Environments/_edit#example-of-files) above**.
-3. [Create a topological map of the environment](https://github.com/DavMrc/multirobot_interference/wiki/Creating-a-topological-map). When finished, the topological map, the adjacency list and the `visualiseimage.png` will be added under `envs/YOUR_SUBF_NAME/`.
+3. [Create a topological map of the environment](https://github.com/DavMrc/multirobot_interference/wiki/Creating-a-topological-map). When finished, the topological map, the adjacency list and the `visualiseimage.png` will be added under `envs/YOUR_ENV_NAME/`.
 4. You're now ready to use the environment in your experiments.
 
 ## Environment usage

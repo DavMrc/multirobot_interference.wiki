@@ -4,9 +4,9 @@
 This package provides:  
 1. multirobot navigation system for Turtlebot3 robots in a topological environment
 2. planner that dispatches patrolling goals to all the robots
-3. patrolling strategy being the minimization of the idleness of each point of interest defined in the topological map
+3. patrolling strategy, being the minimization of the idleness of each point of interest defined in the topological map
 4. multirobot patrolling simulation, based on the above requirements
-5. analysis of the **performance** of the simulation, based on the trade-off between idleness and interference
+5. analysis of the **performance** of the simulation, based on the trade-off between idleness and intra-robot interference
   
 Most Python files are commented, so the purpose of the scripts (and thus the respecting nodes) **won't** be covered here _unless strictly necessary_.  
 
@@ -24,6 +24,8 @@ Most Python files are commented, so the purpose of the scripts (and thus the res
     * termcolor
 
 ## Usage
-1. [Create a new environment](https://github.com/DavMrc/multirobot_interference/wiki/Environments) for your simulations (or use one of the three that has been provided).
-2. [Create a topological map](https://github.com/DavMrc/multirobot_interference/wiki/Topological-map) for the environment.
-3. Run the simulation using one of the provided [launch files](https://github.com/DavMrc/multirobot_interference/wiki/Launch-files).
+1. [Create a new environment](https://github.com/DavMrc/multirobot_interference/wiki/Environments) for your simulations (or use one of the three that has been provided)
+2. [Create a topological map](https://github.com/DavMrc/multirobot_interference/wiki/Topological-map) for the environment
+3. [Configure the simulation parameters](https://github.com/DavMrc/multirobot_interference/wiki/Simulation-parameters) to suit your needs.
+4. Run the simulation using one of the provided [launch files](https://github.com/DavMrc/multirobot_interference/wiki/Launch-files).
+5. If you've chosen to save the simulation's performance data, [run the analysis tool](https://github.com/DavMrc/multirobot_interference/wiki/Performance-analysis).

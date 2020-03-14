@@ -19,9 +19,11 @@ Most Python files are commented, so the purpose of the scripts (and thus the res
     * numpy
     * matplotlib
     * cv2
-    * [webcolors](https://pypi.org/project/webcolors/1.3/)
+    * webcolors
     * networkx
     * termcolor
+
+    they all can be installed using `pip`
 
 ## Usage
 1. [Create a new environment](https://github.com/DavMrc/multirobot_interference/wiki/Environments) for your simulations (or use one of the three that has been provided)

@@ -27,5 +27,5 @@ Most Python files are commented, so the purpose of the scripts (and thus the res
 1. [Create a new environment](https://github.com/DavMrc/multirobot_interference/wiki/Environments) for your simulations (or use one of the three that has been provided)
 2. [Create a topological map](https://github.com/DavMrc/multirobot_interference/wiki/Topological-map) for the environment
 3. [Configure the simulation parameters](https://github.com/DavMrc/multirobot_interference/wiki/Simulation-parameters) to suit your needs.
-4. Run the simulation using one of the provided [launch files](https://github.com/DavMrc/multirobot_interference/wiki/Launch-files).
+4. Run the simulation using one of the provided [launch files](https://github.com/DavMrc/multirobot_interference/wiki/Launch-files). For example, using the `office `environment, execute `roslaunch multirobot_interference start.launch environment:=office`
 5. If you've chosen to save the simulation's performance data, [run the analysis tool](https://github.com/DavMrc/multirobot_interference/wiki/Performance-analysis).

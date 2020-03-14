@@ -15,7 +15,7 @@ Most Python files are commented, so the purpose of the scripts (and thus the res
 * Gazebo as virtualizer, thus you'll need to have it installed. If you don't, refer to this [ROS Wiki guide](http://wiki.ros.org/gazebo_ros_pkgs).
 * [Turtlebot3](http://emanual.robotis.com/docs/en/platform/turtlebot3/overview/#overview) as virtual robot. As of version 1.0.0, no other robots are supported. Gladly accepting pull requests.
 * [RViz](http://wiki.ros.org/rviz) as debugging and visualising tool. It should come with every ROS distro.
-* **Python 2.7** and external modules such as: (**TODO: check versions**)
+* **Python 2.7** and external modules such as:
     * numpy
     * matplotlib
     * cv2
